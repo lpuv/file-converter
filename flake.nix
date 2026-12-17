@@ -26,6 +26,7 @@
             cp -r ${./site} $out
             chmod -R u+w $out
             tar -xzf ${occt} -C "$TMPDIR" package/dist/occt-import-js.wasm
+            mkdir -p $out/a/cad
             cp "$TMPDIR/package/dist/occt-import-js.wasm" $out/a/cad/occt-import-js.6b3fb98a03.wasm
 
             # the two custom engine builds must be dropped into site/ by hand (see README)
